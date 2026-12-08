@@ -1,0 +1,13 @@
+{
+  "name": "dr-nasim-parvanian-clinic",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild source/app.js --bundle --minify --format=esm --outfile=app.js",
+    "test": "node tests/browser-test.cjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "esbuild": "^0.28.2"
+  }
+}
