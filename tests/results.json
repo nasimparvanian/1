@@ -1,0 +1,524 @@
+[
+  {
+    "round": 1,
+    "device": "Laptop",
+    "checks": [
+      {
+        "name": "Splash closes",
+        "ok": true
+      },
+      {
+        "name": "No horizontal overflow",
+        "ok": true
+      },
+      {
+        "name": "Font loads",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.15",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.15",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.5",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.5",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.9",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.9",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.25",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.25",
+        "ok": true
+      },
+      {
+        "name": "No autoplay",
+        "ok": true
+      },
+      {
+        "name": "Services active",
+        "ok": true
+      },
+      {
+        "name": "About active",
+        "ok": true
+      },
+      {
+        "name": "Images loaded",
+        "ok": true
+      },
+      {
+        "name": "Booking opens",
+        "ok": true
+      },
+      {
+        "name": "WhatsApp request URL",
+        "ok": true
+      },
+      {
+        "name": "English switch",
+        "ok": true
+      },
+      {
+        "name": "Persian switch",
+        "ok": true
+      },
+      {
+        "name": "No runtime errors",
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "round": 1,
+    "device": "Mobile",
+    "checks": [
+      {
+        "name": "Splash closes",
+        "ok": true
+      },
+      {
+        "name": "No horizontal overflow",
+        "ok": true
+      },
+      {
+        "name": "Font loads",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.15",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.15",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.5",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.5",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.9",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.9",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.25",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.25",
+        "ok": true
+      },
+      {
+        "name": "No autoplay",
+        "ok": true
+      },
+      {
+        "name": "Services active",
+        "ok": true
+      },
+      {
+        "name": "About active",
+        "ok": true
+      },
+      {
+        "name": "Images loaded",
+        "ok": true
+      },
+      {
+        "name": "Booking opens",
+        "ok": true
+      },
+      {
+        "name": "WhatsApp request URL",
+        "ok": true
+      },
+      {
+        "name": "English switch",
+        "ok": true
+      },
+      {
+        "name": "Persian switch",
+        "ok": true
+      },
+      {
+        "name": "No runtime errors",
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "round": 2,
+    "device": "Laptop",
+    "checks": [
+      {
+        "name": "Splash closes",
+        "ok": true
+      },
+      {
+        "name": "No horizontal overflow",
+        "ok": true
+      },
+      {
+        "name": "Font loads",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.15",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.15",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.5",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.5",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.9",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.9",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.25",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.25",
+        "ok": true
+      },
+      {
+        "name": "No autoplay",
+        "ok": true
+      },
+      {
+        "name": "Services active",
+        "ok": true
+      },
+      {
+        "name": "About active",
+        "ok": true
+      },
+      {
+        "name": "Images loaded",
+        "ok": true
+      },
+      {
+        "name": "Booking opens",
+        "ok": true
+      },
+      {
+        "name": "WhatsApp request URL",
+        "ok": true
+      },
+      {
+        "name": "English switch",
+        "ok": true
+      },
+      {
+        "name": "Persian switch",
+        "ok": true
+      },
+      {
+        "name": "No runtime errors",
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "round": 2,
+    "device": "Mobile",
+    "checks": [
+      {
+        "name": "Splash closes",
+        "ok": true
+      },
+      {
+        "name": "No horizontal overflow",
+        "ok": true
+      },
+      {
+        "name": "Font loads",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.15",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.15",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.5",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.5",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.9",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.9",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.25",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.25",
+        "ok": true
+      },
+      {
+        "name": "No autoplay",
+        "ok": true
+      },
+      {
+        "name": "Services active",
+        "ok": true
+      },
+      {
+        "name": "About active",
+        "ok": true
+      },
+      {
+        "name": "Images loaded",
+        "ok": true
+      },
+      {
+        "name": "Booking opens",
+        "ok": true
+      },
+      {
+        "name": "WhatsApp request URL",
+        "ok": true
+      },
+      {
+        "name": "English switch",
+        "ok": true
+      },
+      {
+        "name": "Persian switch",
+        "ok": true
+      },
+      {
+        "name": "No runtime errors",
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "round": 3,
+    "device": "Laptop",
+    "checks": [
+      {
+        "name": "Splash closes",
+        "ok": true
+      },
+      {
+        "name": "No horizontal overflow",
+        "ok": true
+      },
+      {
+        "name": "Font loads",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.15",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.15",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.5",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.5",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.9",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.9",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.25",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.25",
+        "ok": true
+      },
+      {
+        "name": "No autoplay",
+        "ok": true
+      },
+      {
+        "name": "Services active",
+        "ok": true
+      },
+      {
+        "name": "About active",
+        "ok": true
+      },
+      {
+        "name": "Images loaded",
+        "ok": true
+      },
+      {
+        "name": "Booking opens",
+        "ok": true
+      },
+      {
+        "name": "WhatsApp request URL",
+        "ok": true
+      },
+      {
+        "name": "English switch",
+        "ok": true
+      },
+      {
+        "name": "Persian switch",
+        "ok": true
+      },
+      {
+        "name": "No runtime errors",
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "round": 3,
+    "device": "Mobile",
+    "checks": [
+      {
+        "name": "Splash closes",
+        "ok": true
+      },
+      {
+        "name": "No horizontal overflow",
+        "ok": true
+      },
+      {
+        "name": "Font loads",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.15",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.15",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.5",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.5",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.9",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.9",
+        "ok": true
+      },
+      {
+        "name": "Video scroll 0.25",
+        "ok": true
+      },
+      {
+        "name": "Header fixed 0.25",
+        "ok": true
+      },
+      {
+        "name": "No autoplay",
+        "ok": true
+      },
+      {
+        "name": "Services active",
+        "ok": true
+      },
+      {
+        "name": "About active",
+        "ok": true
+      },
+      {
+        "name": "Images loaded",
+        "ok": true
+      },
+      {
+        "name": "Booking opens",
+        "ok": true
+      },
+      {
+        "name": "WhatsApp request URL",
+        "ok": true
+      },
+      {
+        "name": "English switch",
+        "ok": true
+      },
+      {
+        "name": "Persian switch",
+        "ok": true
+      },
+      {
+        "name": "No runtime errors",
+        "ok": true
+      }
+    ],
+    "errors": []
+  }
+]
